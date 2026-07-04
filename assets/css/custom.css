@@ -1,0 +1,19 @@
+/* 视频容器样式 */
+.local-video,
+.youtube-embed,
+.bilibili {
+  margin: 1.5em 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 多栏布局响应式 */
+@media (max-width: 768px) {
+  .custom-row {
+    flex-direction: column !important;
+  }
+  .custom-col {
+    flex: 1 1 100% !important;
+  }
+}

@@ -1,0 +1,6 @@
+# Privacy config
+
+[x]
+  enableDNT = true
+[youtube]
+  privacyEnhanced = true

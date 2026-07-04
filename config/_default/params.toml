@@ -1,0 +1,102 @@
+# DoIt 主题参数配置
+
+# DoIt 主题版本
+version = "0.4.X"
+
+# 默认主题外观（跟随系统）
+defaultTheme = "auto"
+
+# 日期格式
+dateFormat = "2006-01-02"
+
+# 作者信息
+[author]
+  name = "Wanghainuo2004"
+  link = "https://github.com/Wanghainuo2004"
+
+# Header 配置
+[header]
+  themeChangeMode = "select"
+  [header.title]
+    name = "王海诺的博客"
+
+# Footer 配置
+[footer]
+  enable = true
+  since = 2026
+  hugo = true
+  copyright = true
+  author = true
+
+# 搜索配置（使用 Fuse.js，无需外部服务）
+[search]
+  enable = true
+  type = "fuse"
+  contentLength = 4000
+  placeholder = "搜索文章..."
+  maxResultLength = 10
+  snippetLength = 50
+  [search.fuse]
+    isCaseSensitive = false
+    minMatchCharLength = 2
+    threshold = 0.1
+    ignoreLocation = true
+
+# 首页配置
+[home]
+  rss = 10
+  [home.profile]
+    enable = true
+    avatarURL = "/images/avatar.webp"
+    title = "王海诺"
+    subtitle = "记录学习与思考"
+    typeit = true
+    social = true
+  [home.posts]
+    enable = true
+    paginate = 7
+
+# 社交链接
+[social]
+  GitHub = "Wanghainuo2004"
+
+# Section 页面配置
+[section]
+  paginate = 20
+  dateFormat = "01-02"
+  [section.recentlyUpdated]
+    enable = true
+
+# 文章页面配置
+[page]
+  hiddenFromHomePage = false
+  hiddenFromSearch = false
+  lightgallery = true
+  ruby = true
+  fraction = true
+  linkToMarkdown = true
+  seriesNavigation = true
+  enableLastMod = true
+  enableWordCount = true
+  enableReadingTime = true
+
+# 目录（TOC）配置
+[page.toc]
+  enable = true
+
+# 代码块配置
+[page.code]
+  copy = true
+  maxShownLines = 50
+
+# 阅读进度条
+[page.readingProgress]
+  enable = true
+
+# 底部评论区（暂不启用）
+[comment]
+  enable = false
+
+# 自定义 CSS
+[params.css]
+  custom = ["css/custom.css"]

@@ -1,0 +1,4 @@
+{{ $width := .Get "width" | default "50%" }}
+<div class="custom-col" style="flex: 1 1 {{ $width }}; min-width: 250px;">
+  {{ .Inner }}
+</div>

@@ -1,0 +1,20 @@
+{{ $src := .Get "src" }}
+{{ $poster := .Get "poster" | default "" }}
+{{ $width := .Get "width" | default "100%" }}
+{{ $autoplay := .Get "autoplay" | default "false" }}
+{{ $loop := .Get "loop" | default "false" }}
+{{ $muted := .Get "muted" | default "false" }}
+
+<div class="local-video" style="max-width: {{ $width }}; margin: 0 auto;">
+  <video
+    controls
+    {{ if eq $autoplay "true" }}autoplay{{ end }}
+    {{ if eq $loop "true" }}loop{{ end }}
+    {{ if eq $muted "true" }}muted{{ end }}
+    {{ with $poster }}poster="{{ . }}"{{ end }}
+    style="width: 100%; border-radius: 8px;"
+  >
+    <source src="{{ $src }}" type="video/mp4">
+    你的浏览器不支持视频播放。
+  </video>
+</div>

@@ -1,0 +1,10 @@
+[highlight]
+  codeFences = true
+  guessSyntax = true
+  lineNos = true
+  lineNumbersInTable = true
+  noClasses = false
+
+[goldmark]
+  [goldmark.renderer]
+    unsafe = true

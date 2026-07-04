@@ -1,0 +1,27 @@
+[[main]]
+  identifier = "archives"
+  pre = "<i class='fas fa-archive fa-fw'></i>"
+  name = "归档"
+  url = "/archives/"
+  weight = 10
+
+[[main]]
+  identifier = "tags"
+  pre = "<i class='fas fa-tags fa-fw'></i>"
+  name = "标签"
+  url = "/tags/"
+  weight = 20
+
+[[main]]
+  identifier = "categories"
+  pre = "<i class='fas fa-th fa-fw'></i>"
+  name = "分类"
+  url = "/categories/"
+  weight = 30
+
+[[main]]
+  identifier = "search"
+  pre = "<i class='fas fa-search fa-fw'></i>"
+  name = "搜索"
+  url = "/search/"
+  weight = 40
